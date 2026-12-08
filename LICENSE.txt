@@ -27,7 +27,7 @@ Any commercial use beyond the 30-day evaluation period—including but not
 limited to ongoing use within a commercial enterprise, for-profit research,
 or integration into commercial services or products—is strictly prohibited
 without a separate commercial license granted via an official "ADPLS
-Software License Certificate" ("ADPLS ソフトウェア使用許諾証") and
+Software License Certificate" ("ADPLS ソフトウェアライセンス証書) and
 governed by the separate Commercial EULA ("COMMERCIAL_LICENSE.txt") issued
 by the Author.
 
