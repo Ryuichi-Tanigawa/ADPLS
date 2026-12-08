@@ -63,7 +63,7 @@ ADPLS is distributed as closed-source proprietary software under a custom End-Us
 
 - **Academic & Non-Commercial Use**: Free of charge for personal, educational, academic, and non-commercial research purposes.
 - **Commercial Evaluation (30-Day Trial)**: Commercial entities and for-profit organizations are permitted to download and use this software free of charge for a **30-day evaluation period** solely for internal testing and feasibility assessment.
-- **Commercial License**: Continued commercial or internal business use beyond the 30-day evaluation period requires a separate commercial license (single-PC perpetual license for v1.x releases, granted via an official **ADPLS Software License Certificate / ADPLS ソフトウェア使用許諾証**).
+- **Commercial License**: Continued commercial or internal business use beyond the 30-day evaluation period requires a separate commercial license (single-PC perpetual license for v1.x releases, granted via an official **ADPLS Software License Certificate / ADPLS ソフトウェアライセンス証書**).
   - *Availability Notice*: Commercial licensing is currently handled on a referral/introduction basis. A public inquiry form is planned alongside our upcoming ChemRxiv preprint publication.
 
 ### Citation
