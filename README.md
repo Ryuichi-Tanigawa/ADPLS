@@ -1,0 +1,86 @@
+# ADPLS (NMR Proximal Hybrid Baseline Corrector)
+
+ADPLS is an advanced baseline correction tool for 1D NMR spectra combining adaptive reweighted penalized least squares (arPLS) with interactive hard-anchor constraints.
+
+---
+
+## Features
+- **Adaptive Baseline Fitting**: Uses the arPLS algorithm to effectively estimate complex baseline distortions commonly observed in cryogenic probe measurements without accidental peak suppression.
+- **Interactive Hard-Anchor Constraints**: Powered by the **ADMM optimization framework**, allowing users to manually specify fixed baseline regions to protect broad signals (such as synthetic polymer $^{13}\text{C}$ peaks) from being distorted.
+- **Bruker TopSpin Integration**: Direct importing from Bruker 1D binary data (`1r`) and seamless exporting of corrected spectra back into new `pdata` directories.
+- **Reproducible Workflow**: Supports saving/loading analysis parameters and anchor regions as JSON profiles, as well as exporting processed arrays as `.npz` files.
+- **Offline Execution**: Runs entirely locally without network communication or external data transmission.
+
+---
+
+## System Requirements
+- **OS**: Windows 11 (64-bit recommended)
+- **Runtime**: Self-contained portable GUI executable (unpack the distributed ZIP archive and run directly)
+
+---
+
+## How to Use & Data Preparation
+
+### 1. Data Processing in Bruker TopSpin
+- Ensure your 1D NMR spectrum (e.g., $^{13}\text{C}$ or $^{1}\text{H}$) has already undergone **Fourier Transformation (FT)** and **Phase Correction** in TopSpin.
+
+### 2. Loading Data
+1. Launch the ADPLS executable.
+2. In **1. Experiment Directory**, set the path (`Dir`) to your TopSpin experiment directory (`EXPNO`) using **Browse** or direct input.
+3. Set the original processed data directory number in `pdata` (e.g., `1`).
+4. Click **Load 1r**. The original spectrum will be loaded and displayed in gray in the plot area.
+
+### 3. Baseline Correction & Parameter Adjustment
+1. **Range Filtering (`Range (ppm)`)**: Set the target chemical shift range to exclude distorted edge regions from baseline calculation.
+2. **Rigidity (`Rigidity (Lambda)`)**: Adjust the smoothing parameter via the slider or text input.
+   - Smaller values fit tighter to peaks.
+   - Larger values create a smoother, more rigid baseline (recommended when using anchor regions).
+3. **Run Calculation**: Click **Run Baseline Correction**. Click **Reset** to restore default parameters.
+
+### 4. Specifying Baseline Regions (Anchor Mode - Optional)
+- To protect broad peak regions (e.g., polymer signals) or pin known baseline areas, left-click and drag across the plot to select green **Anchor (Fixed)** regions.
+- Multiple anchor regions can be set. To reset, click **Clear Anchor Regions**.
+- *Note*: Ensure navigation/zoom tools on the plot toolbar are deactivated before dragging to select regions.
+
+### 5. Saving & Exporting Results
+- **Export to TopSpin**: Enter a non-existing destination directory number in **New pdata No.** (e.g., `999`) and click **Export to TopSpin**. The original processing parameters from the source `pdata` will be cloned alongside the baseline-corrected `1r` file. Verify the result inside TopSpin (e.g., `re 999`).
+- **Save Data (`.npz`)**: Click **Save Data (.npz)** to export `ppm`, raw spectrum, baseline, and corrected spectrum arrays for external analysis.
+- **Parameter Profiles**: Use **Export Parameters** and **Import Parameters** to save or reuse chemical shift ranges, solver parameters, and anchor regions in JSON format.
+
+---
+
+## Advanced Options
+
+- **`Rho`**: Controls the ADMM constraint synchronization step size (Default: `0.1`).
+- **`Max Iter`**: Maximum convergence iterations for the solver (Default: `300`).
+- *Recommendation*: Keep these parameters at their default values unless handling specific non-convergent cases.
+
+---
+
+## License & Terms of Use
+
+ADPLS is distributed as closed-source proprietary software under a custom End-User License Agreement (EULA). Please refer to **`LICENSE.txt`** for full terms.
+
+- **Academic & Non-Commercial Use**: Free of charge for personal, educational, academic, and non-commercial research purposes.
+- **Commercial Evaluation (30-Day Trial)**: Commercial entities and for-profit organizations are permitted to download and use this software free of charge for a **30-day evaluation period** solely for internal testing and feasibility assessment.
+- **Commercial License**: Continued commercial or internal business use beyond the 30-day evaluation period requires a separate commercial license (single-PC perpetual license for v1.x releases, granted via an official **ADPLS Software License Certificate / ADPLS ソフトウェア使用許諾証**).
+  - *Availability Notice*: Commercial licensing is currently handled on a referral/introduction basis. A public inquiry form is planned alongside our upcoming ChemRxiv preprint publication.
+
+### Citation
+If you use ADPLS or results generated by this software in published research, academic papers, theses, or presentations, please cite the Author and Software as follows:
+> Ryuichi Tanigawa, *ADPLS: Proximal Baseline Corrector for 1D NMR* (Version 1.x), TANIGAWA AGRISCIENCE, 2026.
+
+---
+
+## Community & Support
+
+- **Community**: Please use the **Discussions** tab in this GitHub repository to ask questions, share usage examples, and exchange information with other users.
+- **Disclaimer**: Provided "as is" for evaluation and research purposes. Individual technical support or customized bug fixes are not provided.
+
+---
+
+## Acknowledgments & Third-Party Licenses
+
+- **Author**: Ryuichi Tanigawa (TANIGAWA AGRISCIENCE)
+- **Scientific Background & Acknowledgments**: Please refer to **`ACKNOWLEDGMENTS.txt`** for key academic literature and technical assistance notes (including Google Gemini).
+- **Third-Party Software**: This distribution bundles open-source libraries and runtime components. Please refer to **`THIRD_PARTY_LICENSES.txt`** for applicable copyright notices and license terms.

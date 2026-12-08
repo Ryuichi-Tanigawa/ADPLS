@@ -1,0 +1,357 @@
+THIRD-PARTY SOFTWARE NOTICES AND LICENSES
+ADPLS (NMR Proximal Hybrid Baseline Corrector) - Windows Portable Distribution
+
+This distribution of ADPLS includes third-party open-source software libraries
+and runtime components (located primarily within the "_internal" directory).
+The proprietary portions of ADPLS remain the intellectual property of
+Ryuichi Tanigawa (TANIGAWA AGRISCIENCE). Your use of the third-party
+components listed below is governed by their respective license terms.
+
+Notice regarding bundled package metadata:
+Additional package-specific copyright notices and license files may also be
+present inside the "_internal" directory (e.g., within "*.dist-info").
+
+================================================================================
+1. PYTHON RUNTIME, SCIENTIFIC LIBRARIES, GUI & PACKAGING TOOLS
+================================================================================
+
+- Python (3.11.18)
+  License: Python Software Foundation License Version 2 (PSF-2.0)
+  Copyright (c) 2001-2026 Python Software Foundation. All rights reserved.
+  URL: https://docs.python.org/3/license.html
+
+- Tcl / Tk (8.6.13) [tcl86t.dll, tk86t.dll]
+  License: Tcl/Tk License (BSD-style)
+  Copyright (c) Regents of the University of California, Sun Microsystems, Inc.,
+  Scriptics Corporation, and other parties.
+  URL: https://www.tcl-lang.org/software/tcltk/license.html
+
+- NumPy (2.4.6)
+  License: BSD 3-Clause License
+  Copyright (c) 2005-2026, NumPy Developers. All rights reserved.
+  URL: https://numpy.org/
+
+- SciPy (1.17.1)
+  License: BSD 3-Clause License
+  Copyright (c) 2001-2002 Enthought, Inc.
+  Copyright (c) 2003-2026, SciPy Developers. All rights reserved.
+  URL: https://scipy.org/
+
+- Matplotlib (3.11.2)
+  License: Matplotlib License (PSF-based / BSD-compatible)
+  Copyright (c) 2012- Matplotlib Development Team. All rights reserved.
+  (Includes code originally copyright (c) 2002-2013 John D. Hunter)
+  URL: https://matplotlib.org/stable/project/license.html
+
+- Pillow / PIL Fork (13.0.0)
+  License: MIT-CMU License (CMU / Historical Permission Notice and Disclaimer)
+  Copyright (c) 1997-2011 by Secret Labs AB.
+  Copyright (c) 1995-2011 by Fredrik Lundh and contributors.
+  Copyright (c) 2010-2026 by Jeffrey A. Clark and contributors.
+  URL: https://pillow.readthedocs.io/
+
+- ContourPy (1.3.3)
+  License: BSD 3-Clause License
+  URL: https://github.com/contourpy/contourpy
+
+- KiwiSolver (1.5.1)
+  License: BSD 3-Clause License
+  URL: https://github.com/nucleic/kiwi
+
+- Cycler (0.12.1)
+  License: BSD 3-Clause License
+  URL: https://github.com/matplotlib/cycler
+
+- FontTools (4.68.0)
+  License: MIT License
+  URL: https://github.com/fonttools/fonttools
+
+- PyParsing (3.3.3)
+  License: MIT License
+  URL: https://github.com/pyparsing/pyparsing
+
+- python-dateutil (3.0.0)
+  License: Dual Licensed under Apache-2.0 OR BSD-3-Clause
+  URL: https://github.com/dateutil/dateutil
+
+- Packaging (26.3)
+  License: Dual Licensed under Apache-2.0 OR BSD-2-Clause
+  URL: https://github.com/pypa/packaging
+
+- Six (1.17.0)
+  License: MIT License
+  URL: https://github.com/benjaminp/six
+
+- pywin32 (312)
+  License: Python Software Foundation License Version 2 (PSF-2.0)
+  URL: https://github.com/mhammond/pywin32
+
+- Cython (3.3.0) [bundled directory]
+  License: Apache License 2.0
+  URL: https://cython.org/
+
+- Setuptools (84.2.1) [bundled directory]
+  License: MIT License
+  URL: https://github.com/pypa/setuptools
+
+- PyInstaller Bootloader & Runtime Hooks (6.22.3)
+  License: GPL-2.0-or-later WITH Bootloader-exception (runtime hooks: Apache-2.0)
+  Copyright (c) 2010- PyInstaller Development Team;
+  Copyright (c) 2005-2009 Giovanni Bajo;
+  Based on previous work copyright (c) 2002 McMillan Enterprises, Inc.
+  Note: The PyInstaller Bootloader Distribution Exception grants unlimited
+  permission to link or embed the compiled bootloader into combinations with
+  other programs and distribute those combinations without restriction.
+  URL: https://pyinstaller.org/en/stable/license.html
+
+================================================================================
+2. BUNDLED NATIVE LIBRARIES & SYSTEM RUNTIMES (_internal)
+================================================================================
+
+[Permissive / Public Domain Native Libraries]
+- OpenBLAS / libblas / libcblas / liblapack (0.3.34)
+  [openblas.dll, libblas.dll, libcblas.dll, liblapack.dll]
+  License: BSD 3-Clause License
+  Copyright (c) 2011-2026, The OpenBLAS Project. All rights reserved.
+  URL: https://github.com/OpenMathLib/OpenBLAS
+
+- Qhull (2020.2) [qhull_r.dll]
+  License: Qhull License (BSD-like)
+  URL: http://www.qhull.org/
+
+- OpenSSL (3.6.5) [libcrypto-3-x64.dll, libssl-3-x64.dll]
+  License: Apache License 2.0
+  URL: https://www.openssl.org/
+
+- FreeType (2.14.3) [freetype.dll]
+  License: Dual Licensed under FreeType License (FTL) OR GPL-2.0-only
+  (Distributed under the FreeType License)
+  URL: https://freetype.org/license.html
+
+- HarfBuzz (15.0.0) [harfbuzz.dll]
+  License: Old MIT License
+  URL: https://github.com/harfbuzz/harfbuzz
+
+- libraqm (0.11.0) [raqm-0.dll]
+  License: MIT License
+  URL: https://github.com/HOST-Oman/libraqm
+
+- Little CMS (2.19.1) [lcms2.dll]
+  License: MIT License
+  URL: https://www.littlecms.com/
+
+- LERC (4.2.0) [Lerc.dll]
+  License: Apache License 2.0
+  Copyright (c) 2015-2026 Esri.
+  URL: https://github.com/Esri/lerc
+
+- libjpeg-turbo (3.2.1) [jpeg8.dll]
+  License: IJG License / Modified BSD 3-Clause / Zlib
+  URL: https://libjpeg-turbo.org/
+
+- libpng (1.6.59) [libpng16.dll]
+  License: libpng License (Zlib-style)
+  URL: http://www.libpng.org/pub/png/libpng.html
+
+- libtiff (4.7.2) [tiff.dll]
+  License: libtiff License (BSD-like)
+  URL: https://libtiff.gitlab.io/libtiff/
+
+- libwebp (1.6.0) [libwebp.dll, libwebpdemux.dll, libwebpmux.dll, libsharpyuv.dll]
+  License: BSD 3-Clause License
+  URL: https://chromium.googlesource.com/webm/libwebp
+
+- OpenJPEG (2.5.4) [openjp2.dll]
+  License: BSD 2-Clause License
+  URL: https://github.com/uclouvain/openjpeg
+
+- PCRE2 (10.47) [pcre2-8.dll]
+  License: BSD 3-Clause License
+  URL: https://github.com/PCRE2Project/pcre2
+
+- Expat (2.9.0) [libexpat.dll]
+  License: MIT License
+  URL: https://libexpat.github.io/
+
+- libffi (3.7.0) [ffi-8.dll]
+  License: MIT License
+  URL: https://sourceware.org/libffi/
+
+- libdeflate (1.25) [deflate.dll]
+  License: MIT License
+  URL: https://github.com/ebiggers/libdeflate
+
+- zlib (1.3.2) & zlib-ng (2.3.3) [zlib.dll, zlib1.dll, zlib-ng2.dll]
+  License: Zlib License
+  URL: https://zlib.net/ / https://github.com/zlib-ng/zlib-ng
+
+- bzip2 (1.0.8) [libbz2.dll]
+  License: bzip2 License (BSD-style)
+  URL: https://sourceware.org/bzip2/
+
+- XZ Utils / liblzma (5.8.3) [liblzma.dll]
+  License: 0BSD / Public Domain
+  URL: https://tukaani.org/xz/
+
+- Zstandard (1.5.7) [zstd.dll]
+  License: BSD 3-Clause License
+  URL: https://github.com/facebook/zstd
+
+- SQLite (3.54.1) [sqlite3.dll]
+  License: Public Domain (SQLite Blessing)
+  URL: https://www.sqlite.org/copyright.html
+
+- IANA Time Zone Database (tzdata 2026e)
+  License: Public Domain
+  URL: https://www.iana.org/time-zones
+
+[Microsoft Windows / Visual C++ Redistributable Runtime]
+- Microsoft Visual C++ Runtime & Universal CRT Components
+  [vcruntime140*.dll, msvcp140*.dll, concrt140.dll, vcomp140.dll,
+   vcamp140.dll, vccorlib140.dll, ucrtbase.dll, api-ms-win-*.dll]
+  License: Microsoft Software License Terms (Redistributable Runtime)
+
+================================================================================
+3. DYNAMICALLY LINKED LGPL / DUAL-LICENSED COMPONENTS (SOURCE AVAILABILITY)
+================================================================================
+
+The following libraries are included in the "_internal" directory solely as
+separate dynamically linked shared libraries (DLLs). Under the terms of the
+GNU Lesser General Public License (LGPL), you are permitted to replace or
+debug these libraries for your own use, and reverse engineering of these
+specific components for debugging modifications is not restricted by the
+ADPLS End-User License Agreement.
+
+- FriBidi (1.0.17) [fribidi-0.dll]
+  License: LGPL-2.1-or-later
+  Source: https://github.com/fribidi/fribidi
+
+- GLib (2.90.1) [glib-2.0-0.dll]
+  License: LGPL-2.1-or-later
+  Source: https://gitlab.gnome.org/GNOME/glib
+
+- GNU libiconv (1.18) [iconv.dll]
+  License: LGPL-2.1-only
+  Source: https://www.gnu.org/software/libiconv/
+
+- GNU gettext / libintl (0.22.5) [intl-8.dll, charset.dll]
+  License: LGPL-2.1-or-later
+  Source: https://www.gnu.org/software/gettext/
+
+- Graphite2 (1.3.15) [graphite2.dll]
+  License: MPL-1.1 / GPL-2.0-or-later / LGPL-2.1-or-later
+  Source: https://github.com/silnrsi/graphite
+
+Source Code & Build Recipes:
+All packages above were obtained from the conda-forge distribution channel.
+Corresponding source archives and build recipes are publicly available via:
+  - Upstream project repositories listed above
+  - conda-forge feedstocks: https://github.com/conda-forge
+
+================================================================================
+4. STANDARD LICENSE TEXTS AND REFERENCE URLS
+================================================================================
+
+--- BSD 3-Clause License ---
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- BSD 2-Clause License ---
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- MIT License ---
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--- MIT-CMU License (Pillow / PIL) ---
+Permission to use, copy, modify and distribute this software and its
+documentation for any purpose and without fee is hereby granted, provided that
+the above copyright notice appears in all copies and that both that copyright
+notice and this permission notice appear in supporting documentation, and that
+the name of the copyright holders not be used in advertising or publicity
+pertaining to distribution of the software without specific, written prior
+permission.
+
+THE COPYRIGHT HOLDERS DISCLAIM ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,
+INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT
+SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY SPECIAL, INDIRECT OR
+CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA
+OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS
+ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--- Zlib License ---
+This software is provided 'as-is', without any express or implied warranty.
+In no event will the authors be held liable for any damages arising from the
+use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it freely,
+subject to the following restrictions:
+1. The origin of this software must not be misrepresented; you must not claim
+   that you wrote the original software. If you use this software in a product,
+   an acknowledgment in the product documentation would be appreciated but is
+   not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+
+--- Full License Texts for Multi-Section Licenses ---
+The full official texts of the remaining licenses are available at:
+- Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+- Python Software Foundation License 2.0: https://opensource.org/license/Python-2.0
+- FreeType License (FTL): https://freetype.org/FTL.TXT
+- GNU Lesser General Public License v2.1: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
+- Mozilla Public License 1.1: https://www.mozilla.org/en-US/MPL/1.1/
+- GNU General Public License v2.0: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt

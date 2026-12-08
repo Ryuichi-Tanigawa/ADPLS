@@ -1,0 +1,100 @@
+CUSTOM END-USER LICENSE AGREEMENT (EULA)
+Copyright (c) 2026 Ryuichi Tanigawa (TANIGAWA AGRISCIENCE). All rights reserved.
+
+This software ("ADPLS" or the "Software") consists of proprietary code and
+specific bundled components under the terms defined below. By downloading,
+installing, or using the Software, you agree to be bound by the terms of
+this License.
+
+1. PERMITTED USE
+
+(a) ACADEMIC & NON-COMMERCIAL USE:
+Users are permitted to use this Software free of charge solely for
+personal, educational, academic, and non-commercial research purposes.
+
+(b) COMMERCIAL EVALUATION (30-DAY TRIAL):
+Commercial enterprises and for-profit organizations are permitted to
+download and use this Software free of charge for a single evaluation
+period of thirty (30) days from the date of first installation or execution,
+solely for internal testing and feasibility assessment. The Software may
+not be used for ongoing commercial production, routine industrial analysis,
+or revenue-generating services during the evaluation period. Upon expiration
+of the 30-day evaluation period, you must either obtain a valid commercial
+license or cease all use and delete all copies of the Software.
+
+(c) COMMERCIAL USE RESTRICTED:
+Any commercial use beyond the 30-day evaluation period—including but not
+limited to ongoing use within a commercial enterprise, for-profit research,
+or integration into commercial services or products—is strictly prohibited
+without a separate commercial license granted via an official "ADPLS
+Software License Certificate" ("ADPLS ソフトウェア使用許諾証") and
+governed by the separate Commercial EULA ("COMMERCIAL_LICENSE.txt") issued
+by the Author.
+
+2. ACADEMIC & PROFESSIONAL CITATION
+
+If you use this Software or its generated results in any published research,
+academic papers, theses, presentations, or reports, you are required to
+properly cite the Author and the Software as follows:
+  Ryuichi Tanigawa, "ADPLS: Proximal Baseline Corrector for 1D NMR"
+  (Version 1.x), TANIGAWA AGRISCIENCE, 2026.
+
+3. REDISTRIBUTION RESTRICTIONS
+
+Redistributing any components or the Software as a whole to third parties
+without prior written permission from the Author is strictly prohibited,
+except as expressly permitted under applicable third-party open-source
+licenses listed in "THIRD_PARTY_LICENSES.txt".
+
+4. RESTRICTIONS
+
+(a) REVERSE ENGINEERING:
+Except to the extent expressly permitted by applicable law or applicable
+third-party open-source licenses bundled with the Software, you shall not
+decompile, disassemble, reverse engineer, or otherwise attempt to derive
+the source code of any proprietary parts of this Software (including
+Cython-compiled extension modules).
+
+(b) MODIFICATION:
+You shall not modify, adapt, translate, or create derivative works based
+upon the proprietary portions of this Software.
+
+5. THIRD-PARTY SOFTWARE AND COMPONENTS
+
+This Software bundles certain third-party open-source libraries and runtime
+components, as detailed in "THIRD_PARTY_LICENSES.txt". Your use of such
+third-party components is subject to their respective license terms, which
+take precedence over this Agreement with respect to those components.
+"Bruker" and "TopSpin" are trademarks or registered trademarks of Bruker
+Corporation; the Author is not affiliated with or endorsed by Bruker
+Corporation.
+
+6. DISCLAIMER OF WARRANTY AND LIABILITY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, QUANTITATIVE ACCURACY, AND
+NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES, DATA LOSS, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. USE OF THE SOFTWARE AND
+BACKUP OF ORIGINAL DATA ARE ENTIRELY AT YOUR OWN RISK.
+
+7. TERMINATION
+
+This License is effective until terminated. Your rights under this License
+will terminate automatically without notice if you fail to comply with any
+term(s) of this License, or upon expiration of the 30-day evaluation period
+under Section 1(b) without obtaining a commercial license. Upon termination,
+you shall cease all use of the Software and destroy all copies in your
+possession.
+
+8. GOVERNING LAW AND JURISDICTION
+
+This License shall be governed by and construed in accordance with the laws
+of Japan, without regard to its conflict of law principles. Any dispute
+arising out of or in connection with this License shall be subject to the
+exclusive jurisdiction of the competent district court in Japan having
+jurisdiction over the Author's principal place of business.
